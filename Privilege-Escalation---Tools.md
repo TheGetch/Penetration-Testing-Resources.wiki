@@ -1,4 +1,4 @@
-[Click here]() for Privilege Escalation guides. 
+[Click here](https://github.com/TheGetch/Penetration-Testing-Resources/wiki/Privilege-Escalation) for Privilege Escalation guides. 
 
 ### Windows Exploit Suggester - Next Generation 
 
