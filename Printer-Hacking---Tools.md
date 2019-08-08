@@ -1,4 +1,4 @@
-[Click here]() for Printer Hacking guides.
+[Click here](https://github.com/TheGetch/Penetration-Testing-Resources/wiki/Printer-Hacking) for Printer Hacking guides.
 
 ### PRET - Printer Exploitation Toolkit
 
