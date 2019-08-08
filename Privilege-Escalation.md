@@ -1,4 +1,4 @@
-[Click here]() for Privilege Escalation tools.
+[Click here](https://github.com/TheGetch/Penetration-Testing-Resources/wiki/Privilege-Escalation---Tools) for Privilege Escalation tools.
 
 ### Windows Privilege Escalation Fundamentals
 
