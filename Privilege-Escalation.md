@@ -10,11 +10,11 @@ http://www.fuzzysecurity.com/tutorials/16.html
 
 Enumeration is the key.
 (Linux) privilege escalation is all about:
-	• Collect - Enumeration, more enumeration and some more enumeration.
-	• Process - Sort through data, analyze and prioritization.
-	• Search - Know what to search for and where to find the exploit code.
-	• Adapt - Customize the exploit, so it fits. Not every exploit work for every system "out of the box".
-	• Try - Get ready for (lots of) trial and error.
+* 	Collect - Enumeration, more enumeration and some more enumeration.
+* 	Process - Sort through data, analyze and prioritization.
+* 	Search - Know what to search for and where to find the exploit code.
+* 	Adapt - Customize the exploit, so it fits. Not every exploit work for every system "out of the box".
+* 	Try - Get ready for (lots of) trial and error.
 
 https://blog.g0tmi1k.com/2011/08/basic-linux-privilege-escalation/
 
