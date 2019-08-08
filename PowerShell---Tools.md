@@ -1,4 +1,4 @@
-[Click here]() for PowerShell guides. 
+[Click here](https://github.com/TheGetch/Penetration-Testing-Resources/wiki/PowerShell) for PowerShell guides. 
 
 ### PowerShell Empire
 
