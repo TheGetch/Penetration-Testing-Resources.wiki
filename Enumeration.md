@@ -18,7 +18,7 @@ https://www.youtube.com/watch?v=Hk-21p2m8YY
 
 ### How to Detect Excessive Permissions for User on Windows File Servers
 
-Native Auditing vs. [Netwrix Auditor for Windows File Servers](https://www.netwrix.com/file_server_auditing.html)
+Native Auditing vs. Netwrix Auditor for Windows File Servers
 
 https://www.netwrix.com/how_to_monitor_excessive_permissions_in_everyone_group_on_windows_file_servers.html
 
