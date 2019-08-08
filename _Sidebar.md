@@ -41,5 +41,5 @@
 * [Shell Exploitation](https://github.com/TheGetch/Penetration-Testing-Resources/wiki/Shell-Exploitation---Tools)
 * [Wi-Fi Hacking](https://github.com/TheGetch/Penetration-Testing-Resources/wiki/Wi-Fi-Hacking---Tools)
 * [Wordlists]()
-### [CTFs / Practice]()
-### [Conferences]()
+### [CTFs / Practice](https://github.com/TheGetch/Penetration-Testing-Resources/wiki/CTFs---Practice)
+### [Conferences](https://github.com/TheGetch/Penetration-Testing-Resources/wiki/Conferences)
