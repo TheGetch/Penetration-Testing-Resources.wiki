@@ -1,4 +1,4 @@
-[Click here]() for Active Directory attack guides.
+[Click here](https://github.com/TheGetch/Penetration-Testing-Resources/wiki/Active-Directory) for Active Directory attack guides.
 
 ### BloodHound 
 
