@@ -1,4 +1,4 @@
-[Click here]() for OSINT tools.
+[Click here](https://github.com/TheGetch/Penetration-Testing-Resources/wiki/OSINT---Tools) for OSINT tools.
 
 ### A Pentester’s Guide – Part 1 (OSINT – Passive Recon and Discovery of Assets)
 
