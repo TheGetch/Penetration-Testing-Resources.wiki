@@ -1,5 +1,5 @@
 ### Burp 2.0 Launching Scans
- 
+
 PortSwigger blog about setting up and launching basic scans in Burp 2.0's new scan engine. 
  
 https://portswigger.net/blog/launching-scans
