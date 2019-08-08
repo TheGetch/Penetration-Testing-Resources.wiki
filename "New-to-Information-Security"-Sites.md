@@ -10,7 +10,6 @@ Penetration Test Framework (PTF) - A good starting resource for those getting in
 
 http://www.vulnerabilityassessment.co.uk/Penetration%20Test.html
 
-
 ### Penetration Testing Tools Cheat Sheet
 
 Penetration testing tools cheat sheet, a quick reference high level overview for typical penetration testing engagements. 
@@ -22,12 +21,11 @@ https://highon.coffee/blog/penetration-testing-tools-cheat-sheet/
 Penetration Testing methodology guide with great resources. 
 
 http://www.0daysecurity.com/pentest.html
-
  
 ### The Illustrated TLS Connection
 
 Every byte of a TLS connection explained and reproduced.
- 
+
 https://tls.ulfheim.net/
 
 ### LiveOverflow (YouTube)
@@ -65,6 +63,3 @@ https://www.pentesteracademy.com/course?id=1
 In this course, we will be learning how to use JavaScript for Pentesting.
 
 https://www.pentesteracademy.com/course?id=11
-
-
-
