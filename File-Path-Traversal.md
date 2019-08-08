@@ -8,10 +8,10 @@ https://portswigger.net/web-security/file-path-traversal
 
 Cheat sheet for path traversals against a Windows target.
 
-https://portswigger.net/web-security/file-path-traversal
+https://www.gracefulsecurity.com/path-traversal-cheat-sheet-windows/
 
 ### Path Traversal Cheat Sheet: Linux
 
 Cheat sheet for path traversals against a Linux target.
 
-https://portswigger.net/web-security/file-path-traversal
+https://www.gracefulsecurity.com/path-traversal-cheat-sheet-linux/
