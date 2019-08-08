@@ -1,4 +1,4 @@
-[Click here]() for OSINT guides.
+[Click here](https://github.com/TheGetch/Penetration-Testing-Resources/wiki/OSINT) for OSINT guides.
 
 ### IntelTechniques
 
